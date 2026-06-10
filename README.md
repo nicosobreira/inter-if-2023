@@ -8,7 +8,7 @@ Password:  hcMPm
 
 ## Problems
 
-- [ ] A
+- [x] A
 - [ ] B
 - [ ] C
 - [ ] D
