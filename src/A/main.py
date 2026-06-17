@@ -1,6 +1,4 @@
-criatura = input()
-
-vogais = sum(1 for c in criatura if c.lower() in "aeiou")
+vogais = sum(1 for c in input() if c.lower() in "aeiou")
 
 resto = vogais % 3
 
