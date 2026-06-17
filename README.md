@@ -1,19 +1,13 @@
 # Simulado do IFSP
 
-## Plataforma
-
-Site: <https://boca.ifsp.edu.br>
-Name:      teamjcr4
-Password:  hcMPm
-
 ## Problems
 
 - [x] A
-- [ ] B
-- [ ] C
-- [ ] D
-- [ ] E
-- [ ] F
+- [/] B
+- [x] C
+- [x] D
+- [x] E
+- [x] F
 - [ ] G
 - [ ] H
 - [ ] I
