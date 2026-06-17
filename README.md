@@ -3,7 +3,7 @@
 ## Problems
 
 - [x] A
-- [/] B
+- [-] B
 - [x] C
 - [x] D
 - [x] E
